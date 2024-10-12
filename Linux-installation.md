@@ -1,6 +1,9 @@
 # How to install and use on Linux <img src="https://upload.wikimedia.org/wikipedia/commons/3/35/Tux.svg" alt="Linux" width="25"/>
 
-# There are 3 ways, [one](https://github.com/Mealman1551/ADC/wiki/Linux-installation/_edit#linux-executable) is the Linux executable, [two](https://github.com/Mealman1551/ADC/wiki/Linux-installation/_edit#terminal-requires-python3) is the Terminal way (Requires Pyhton3) and [three](https://github.com/Mealman1551/ADC/wiki/Linux-installation/_edit#wine-installation) is the Windows setup with Wine.
+# There are 3 installation methods:
+1. [Linux executable](https://github.com/Mealman1551/ADC/wiki/Linux-installation/_edit#linux-executable)
+2. [Terminal method (requires Python3)](https://github.com/Mealman1551/ADC/wiki/Linux-installation/_edit#terminal-requires-python3)
+3. [Windows setup using Wine](https://github.com/Mealman1551/ADC/wiki/Linux-installation/_edit#wine-installation)
 
 ***
 
