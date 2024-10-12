@@ -5,4 +5,4 @@
 
 ## Step 3 click on the ADC Archiver in the Windows start menu or the desktop
 
-Now you are using ADC Archiver!
+## _**Now you are using ADC Archiver!**_
