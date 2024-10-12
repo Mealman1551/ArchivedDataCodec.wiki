@@ -1,5 +1,19 @@
 # How to install and use on Linux <img src="https://upload.wikimedia.org/wikipedia/commons/3/35/Tux.svg" alt="Linux" width="25"/>
 
+# There are 3 ways, one is the Linux executable, two is the Terminal way (Requires Pyhton3) and three is the Windows setup with Wine.
+
+***
+
+# Linux executable
+
+## Step 1: Download the executable from here: https://github.com/Mealman1551/ADC/raw/refs/heads/main/Linux-release/adc1.1
+
+## Step 2: Right click the file and select "Run as program"
+
+***
+
+# Terminal (Requires Python3)
+
 ## Step 1: Install Git:
     sudo apt install git
 
@@ -12,4 +26,23 @@
 ## Step 4. Run the script:
     python3 "adc1.1.py"
 
-## _**Now you are using ADC Archiver!**_
+***
+
+# Wine installation
+
+## Step 1: Install the Setup.exe: https://github.com/Mealman1551/ADC/releases/tag/ADC_Archiver_v1.1.0
+
+## Step 2: Update all packages
+    sudo apt update
+
+## Step 3: Install Wine64
+    sudo apt install wine64
+
+## Step 4: Install Wine32
+    sudo apt install wine32
+
+## Step 5: Wine {path to the ADC Archiver setup.exe}
+
+***
+
+###  _**Now you are using ADC Archiver!**_
