@@ -6,7 +6,7 @@
 
 # Linux executable
 
-## Step 1: Download the executable from here: https://github.com/Mealman1551/ADC/raw/refs/heads/main/Linux-release/adc1.1
+## Step 1: Download the executable from here: https://github.com/Mealman1551/ADC/raw/refs/heads/main/exec/adc1.1
 
 ## Step 2: Right click the file and select "Run as program"
 
