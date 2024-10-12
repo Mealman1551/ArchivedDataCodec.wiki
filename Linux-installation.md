@@ -8,7 +8,10 @@
 
 ## Step 1: Download the executable from here: https://github.com/Mealman1551/ADC/raw/refs/heads/main/exec/adc1.1
 
-## Step 2: Right click the file and select "Run as program"
+## Step 2: Make sure the file is runned on this way:
+    chmod +x ./adc1.1
+
+## Step 3: Right click the file and select "Run as program"
 
 ***
 
