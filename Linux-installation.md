@@ -9,7 +9,7 @@
 
 # Linux executable
 
-## Step 1: Download the executable from here: https://github.com/Mealman1551/ADC/raw/refs/heads/main/exec/adc1.1
+## Step 1: Download the executable from here: [Direct Download](https://github.com/Mealman1551/ADC/raw/refs/heads/main/exec/adc1.1)
 
 ## Step 2: Make sure the file is runned on this way:
     chmod +x ./adc1.1
@@ -36,7 +36,7 @@
 
 # Wine installation
 
-## Step 1: Install the Setup.exe: https://github.com/Mealman1551/ADC/releases/tag/ADC_Archiver_v1.1.0
+## Step 1: Install the Setup.exe: [Setup.exe](https://github.com/Mealman1551/ADC/releases/tag/ADC_Archiver_v1.1.0)
 
 ## Step 2: Update all packages
     sudo apt update
