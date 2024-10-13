@@ -2,6 +2,14 @@ Welcome to the ADC wiki!
 
 # What is ADC Archiver
 ADC Archiver is a archiving tool similar to Zip, Tar(algorithm) and Rar, using the Zlib algorithm to extract and create archives.
+
+# Pages
+[Home](https://github.com/Mealman1551/ADC/wiki)
+
+[Linux installation](https://github.com/Mealman1551/ADC/wiki/Linux-installation)
+
+[Windows installation](https://github.com/Mealman1551/ADC/wiki/Windows-installation)
+
 # FAQ's
 **_Q:_**_Why another archiving format?_
 
