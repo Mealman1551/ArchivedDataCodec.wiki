@@ -16,6 +16,8 @@
 
 ## Step 3: Right click the file and select "Run as program"
 
+### Hash 256 must be: `f4b350056c23ee7624a7ceacc1050c3f76886b754d282923578cbee1e88e941a`
+
 ***
 
 # Terminal (Requires Python3)
