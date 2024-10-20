@@ -9,25 +9,25 @@
 # Terminal
 
 ## Step 1. Install Git:
-    ```bash
+
     sudo apt install git
 
 ## Step 2. Clone the repository:
-    ```bash
+
     git clone https://github.com/Mealman1551/adc.git
-    ```
+
 ## Step 3. Navigate to the project directory:
-    ```bash
+
     cd ~/adc/Linux-release
-    ```
+
 ## Step 4. Admin rights:
-    ```bash
+
     chmod +x adc1.1
-    ```
+
 ## Step 5. Run the script:
-    ```bash
+
     ./adc1.1
-    ```
+
 ADC Script Hash 256 should be: `F4B350056C23EE7624A7CEACC1050C3F76886B754D282923578CBEE1E88E941A`
 ***
 
