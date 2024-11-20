@@ -124,7 +124,7 @@ ADC Script Hash 256 should be: `F4B350056C23EE7624A7CEACC1050C3F76886B754D282923
 
 # Wine installation
 
-## Step 1: Install the Setup.exe: [Setup.exe](https://github.com/Mealman1551/ADC/releases/tag/ADC_Archiver_v1.1.0)
+## Step 1: Install the [Setup.exe](https://github.com/Mealman1551/ADC/releases/tag/ADC_Archiver_v1.1.0)
 
 ## Step 2: Update all packages
     sudo {distro install command} update
