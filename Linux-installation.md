@@ -113,18 +113,18 @@
 
 ## Step 4. Admin rights:
 
-    chmod +x adc1.1
+    chmod +x adc1.2
 
 ## Step 5. Run the script:
 
-    ./adc1.1
+    ./adc1.2
 
-ADC Script Hash 256 should be: `F4B350056C23EE7624A7CEACC1050C3F76886B754D282923578CBEE1E88E941A`
+ADC Script Hash 256 should be: `8F5D0B2DA09BCD057C84E5B087995A52D76E492CDBE341DC2268613E611A1A8D`
 ***
 
 # Wine installation
 
-## Step 1: Install the [Setup.exe](https://github.com/Mealman1551/ADC/releases/tag/ADC_Archiver_v1.1.0)
+## Step 1: Install the [Setup.exe](https://github.com/Mealman1551/ADC/releases/tag/ADC_Archiver_v1.2.0)
 
 ## Step 2: Update all packages
     sudo {distro packagemgr command} update
