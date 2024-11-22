@@ -12,20 +12,6 @@ It's only available as a Python Script so it's dynamicly updated.
 ### Python
 Python 3.12.x
 ### Packages
-- os
-  Purpose: Provides functions for interacting with the operating system, such as file path manipulation and retrieving file names.
-  Documentation: os module
-
-- zlib
-  Purpose: Enables compression and decompression of binary data using the zlib format.
-  Documentation: zlib module
-
-- tkinter
-  Purpose: Creates a graphical user interface (GUI) and supports file and directory dialogs via filedialog.
-  Documentation: tkinter module
-
-- sys
-  Purpose: Provides access to system-specific parameters, such as command-line arguments.
-  Documentation: sys module
+Check Aurora readme.md for packages: [readme.md](https://github.com/Mealman1551/ADC/blob/ADC-Unstable-(Aurora)/README.md#python-packages-required)
 
 ###### © 2024 Mealman1551
