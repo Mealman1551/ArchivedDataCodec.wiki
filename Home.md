@@ -10,6 +10,8 @@ ADC Archiver is a archiving tool similar to Zip, Tar.(algorithm) and Rar, using 
 
 [ADC Aurora (Unstable Rolling Release](https://github.com/Mealman1551/ADC/wiki/ADC-Aurora-(Unstable-Rolling-Release)))
 
+[About Parma](https://github.com/Mealman1551/ADC/wiki/About-Parma)
+
 [Linux installation](https://github.com/Mealman1551/ADC/wiki/Linux-installation)
 
 [Windows installation](https://github.com/Mealman1551/ADC/wiki/Windows-installation)
