@@ -4,7 +4,7 @@ If you've seen the variables `parma_compress` and `parma_decompress` in the Pyth
 
 ## What is Parma?
 
-Parma stands for "Parameter Movement Algorithm". It was the first compression algorithm designed for ADC Archiver. However, it was never actually used because it corrupted files.
+Parma stands for "Parameter Movement Algorithm". It was the first compression algorithm I designed for ADC Archiver. However, it was never actually used because it corrupted files.
 
 ## How did Parma work?
 
