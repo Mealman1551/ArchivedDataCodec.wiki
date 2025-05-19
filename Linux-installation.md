@@ -1,12 +1,10 @@
 # How to install and use on Linux <img src="https://upload.wikimedia.org/wikipedia/commons/3/35/Tux.svg" alt="Linux" width="25"/>
 
 ## Requirements
-- A Linux distro
-- Python3
-- Tkinter
+- A Modern Linux distro with at least glibc 2.34
 
 # There are 2 installation methods:
-1. [Terminal method](https://github.com/Mealman1551/ADC/wiki/Linux-installation/_edit#terminal-requires-python3)
+1. [Terminal method](https://github.com/Mealman1551/ADC/wiki/Linux-installation/#Terminal)
 2. [Windows setup using Wine](https://github.com/Mealman1551/ADC/wiki/Linux-installation/_edit#wine-installation)
 
 ***
@@ -46,7 +44,7 @@
 </details>
 
 <details>
-  <summary>openSUSE</summary>
+  <summary>SLE & openSUSE</summary>
 
   ```bash
   sudo zypper install git
@@ -103,28 +101,32 @@
  
  
 
-## Step 2. Clone the repository:
-
+2. Clone the repository:
+    ```bash
     git clone https://github.com/Mealman1551/adc.git
+    ```
+3. Navigate to the project directory:
+    ```bash
+    cd ~/adc/linux-release
+    ```
+4. Extract the binary and dependecies:
+    ```bash
+    tar xf bin.tar.xz
+    ```
+5. Make it executable:
+    ```
+    chmod +x adc.bin
+    ```
 
-## Step 3. Navigate to the project directory:
-
-    cd ~/adc/Linux-release
-
-## Step 4. Admin rights:
-
-    chmod +x adc1.2
-
-## Step 5. Run the script:
-
-    ./adc1.2
-
-ADC Script Hash 256 should be: `8F5D0B2DA09BCD057C84E5B087995A52D76E492CDBE341DC2268613E611A1A8D`
-***
+6. Run the script:
+    ```bash
+    ./adc.bin
+    ```
+---
 
 # Wine installation
 
-## Step 1: Install the [Setup.exe](https://github.com/Mealman1551/ADC/releases/tag/ADC_Archiver_v1.2.0)
+## Step 1: [Download the setup](https://github.com/Mealman1551/ADC/releases/latest)
 
 ## Step 2: Update all packages
     sudo {distro packagemgr command} update
