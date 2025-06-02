@@ -8,13 +8,15 @@ ADC Archiver is a archiving tool similar to Rar but open source, using the Zlib 
 
 [1.2.0 Documentation](https://github.com/Mealman1551/ADC/wiki/1.2.0-Documentation)
 
+[1.3.0 Documentation](https://github.com/Mealman1551/ADC/wiki/1.3.0-Documentation)
+
 [About Parma](https://github.com/Mealman1551/ADC/wiki/About-Parma)
 
 [ADC Aurora (Unstable Rolling Release](https://github.com/Mealman1551/ADC/wiki/ADC-Aurora-(Unstable-Rolling-Release)))
 
 [Codenames](https://github.com/Mealman1551/ADC/wiki/Codenames)
 
-[Linux installation](https://github.com/Mealman1551/ADC/wiki/Linux-installation)
+[Linux usage](https://github.com/Mealman1551/ADC/wiki/Linux-usage)
 
 [Windows installation](https://github.com/Mealman1551/ADC/wiki/Windows-installation)
 
