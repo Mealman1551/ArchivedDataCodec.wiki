@@ -137,7 +137,8 @@
 ## Step 4: Install Wine32
     sudo apt install wine32
 
-## Step 5: Wine {path to the ADC Archiver setup.exe}
+## Step 5: Run the setup
+    Wine {path to the ADC Archiver setup.exe}
 
 ***
 
