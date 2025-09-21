@@ -1,7 +1,7 @@
 # How to install and use on Linux <img src="https://upload.wikimedia.org/wikipedia/commons/3/35/Tux.svg" alt="Linux" width="25"/>
 
 ## Requirements
-- A Modern Linux distro with at least glibc 2.34
+- A Modern Linux distro with at least glibc 2.31
 
 # There are 2 installation methods:
 1. [Terminal method](https://github.com/Mealman1551/ADC/wiki/Linux-installation/#Terminal)
