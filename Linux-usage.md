@@ -3,13 +3,8 @@
 ## Requirements
 - A Modern Linux distro with at least glibc 2.31
 
-# There are 2 installation methods:
-1. [Terminal method](https://github.com/Mealman1551/ADC/wiki/Linux-installation/#Terminal)
-2. [Windows setup using Wine](https://github.com/Mealman1551/ADC/wiki/Linux-installation/#wine-installation)
 
-***
-
-# Terminal
+# Installation
 
 ## Step 1. Install Git:
 
@@ -122,24 +117,5 @@
     ```bash
     ./adc.bin
     ```
----
-
-# Wine installation
-
-## Step 1: [Download the setup](https://github.com/Mealman1551/ADC/releases/latest)
-
-## Step 2: Update all packages
-    sudo {distro packagemgr command} update
-
-## Step 3: Install Wine64
-    sudo apt install wine64
-
-## Step 4: Install Wine32
-    sudo apt install wine32
-
-## Step 5: Run the setup
-    Wine {path to the ADC Archiver setup.exe}
-
-***
 
 ###  _**Now you are using ADC Archiver!**_
