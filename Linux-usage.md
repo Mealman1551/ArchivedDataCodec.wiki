@@ -5,7 +5,7 @@
 
 # There are 2 installation methods:
 1. [Terminal method](https://github.com/Mealman1551/ADC/wiki/Linux-installation/#Terminal)
-2. [Windows setup using Wine](https://github.com/Mealman1551/ADC/wiki/Linux-installation/_edit#wine-installation)
+2. [Windows setup using Wine](https://github.com/Mealman1551/ADC/wiki/Linux-installation/#wine-installation)
 
 ***
 
