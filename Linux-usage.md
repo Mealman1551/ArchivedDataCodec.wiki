@@ -98,22 +98,22 @@
 
 2. Clone the repository:
     ```bash
-    git clone https://github.com/Mealman1551/adc.git
+    git clone https://gitlab.com/adc-project/adclinux.git
     ```
 3. Navigate to the project directory:
     ```bash
-    cd ~/adc/linux-release
+    cd ~/adclinux
     ```
 4. Extract the binary and dependecies:
     ```bash
     tar xf bin.tar.xz
     ```
-5. Make it executable:
+<!-- 5. Make it executable:
     ```
-    chmod +x adc.bin
-    ```
+    chmod +x adc.bin-->
+    ```-->
 
-6. Run the script:
+5. Run the script:
     ```bash
     ./adc.bin
     ```
