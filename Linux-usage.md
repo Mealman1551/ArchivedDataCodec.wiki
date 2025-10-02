@@ -110,7 +110,7 @@
     ```
 <!-- 5. Make it executable:
     ```
-    chmod +x adc.bin-->
+    chmod +x adc.bin
     ```-->
 
 5. Run the script:
