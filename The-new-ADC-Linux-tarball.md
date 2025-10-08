@@ -16,4 +16,6 @@ adc
 ```
 to run ADC.
 
+This tarball is released on: 2025-10-08 14:58
+
 ###### &copy; 2025 Mealman1551
