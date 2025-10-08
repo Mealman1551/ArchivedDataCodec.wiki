@@ -11,7 +11,7 @@
 
 1. Donwload the tarball
 
-You can download the tarball here: [Download](https://gitlab.com/adc-project/adclinux/-/raw/main/adc.tar.xz?inline=false)
+You can download the tarball here: [Download](https://gitlab.com/adc-project/tars/-/raw/main/adc.tar.xz?inline=false)
 
 2. Unpack the tarball
 
