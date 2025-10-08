@@ -18,6 +18,8 @@ ADC Archiver is a archiving tool similar to Rar but open source, using the Zlib 
 
 [Linux usage](https://github.com/Mealman1551/ADC/wiki/Linux-usage)
 
+[The new ADC Linux Tarball](https://github.com/Mealman1551/ADC/wiki/The-new-ADC-Linux-tarball)
+
 [Windows installation](https://github.com/Mealman1551/ADC/wiki/Windows-installation)
 
 # FAQ's
