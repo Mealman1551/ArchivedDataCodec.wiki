@@ -6,7 +6,27 @@
 
 # Installation
 
-## Step 1. Install Git:
+---
+## Tarball
+
+1. Donwload the tarball
+
+You can download the tarball here: [Download](https://gitlab.com/adc-project/adclinux/-/raw/main/adc.tar.xz?inline=false)
+
+2. Unpack the tarball
+
+3. run `install.sh`
+
+4. type
+```bash
+adc
+```
+in the terminal to use ADC
+
+---
+## Legacy:
+
+1. Install Git:
 
 <details>
   <summary>Debian (Ubuntu, Mint etc.)</summary>
@@ -118,4 +138,11 @@
     ./adc.bin
     ```
 
-###  _**Now you are using ADC Archiver!**_
+
+
+## Remove ADC
+
+You can remove ADC by deleting the git repo or running `remove.sh`
+
+
+###### &copy; 2025 Mealman1551
