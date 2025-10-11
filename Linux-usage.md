@@ -169,7 +169,7 @@ You can remove ADC by deleting the git repo or running `remove.sh`
 or via command
 
 ```bash
-
+wget -qO- "https://gitlab.com/adc-project/bash/-/raw/main/remove.sh" | bash
 ```
 
 
