@@ -24,6 +24,11 @@ adc
 in the terminal to use ADC
 
 ## Command
+
+Dependencies:
+1. Wget
+2. xz-utils
+
 ```bash
 mkdir -p ~/adc-temp \
   && cd ~/adc-temp \
