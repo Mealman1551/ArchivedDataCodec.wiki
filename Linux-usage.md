@@ -23,6 +23,10 @@ adc
 ```
 in the terminal to use ADC
 
+---
+
+ADC Portable tarball: [Download](https://gitlab.com/adc-project/adclinux/-/raw/main/bin.tar.xz?ref_type=heads&inline=false)
+
 ## Command
 
 Dependencies:
