@@ -23,6 +23,20 @@ adc
 ```
 in the terminal to use ADC
 
+## Command
+```bash
+mkdir -p ~/adc-temp \
+  && cd ~/adc-temp \
+  && wget -O adc.tar.xz "https://gitlab.com/adc-project/tars/-/raw/main/adc.tar.xz?inline=false" \
+  && tar -xJf adc.tar.xz \
+  && sudo ./install.sh \
+  && cd ~ \
+  && rm -rf ~/adc-temp
+
+```
+
+
+
 ---
 ## Legacy:
 
@@ -151,6 +165,12 @@ if you prefer Git(phased out):
 ## Remove ADC
 
 You can remove ADC by deleting the git repo or running `remove.sh`
+
+or via command
+
+```bash
+
+```
 
 
 ###### &copy; 2025 Mealman1551
