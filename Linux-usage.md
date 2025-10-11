@@ -27,7 +27,7 @@ in the terminal to use ADC
 ## Legacy:
 
 > [!Note]
-> The Git clone way is being phased out, the legacy tarball is still downloadable.
+> The Git clone way is being phased out, the legacy tarball (ADC portable) is still downloadable.
 
 1. Install Git:
 
