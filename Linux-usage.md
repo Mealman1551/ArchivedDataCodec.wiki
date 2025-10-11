@@ -27,7 +27,12 @@ in the terminal to use ADC
 ## Legacy:
 
 > [!Note]
-> The Git clone way is being phased out, the legacy tarball (ADC portable) is still downloadable.
+> The Git clone way is being phased out on october 17 2025, the legacy tarball (ADC Portable) is still downloadable.
+
+ADC Portable tarball: [Download](https://gitlab.com/adc-project/adclinux/-/raw/main/bin.tar.xz?ref_type=heads&inline=false)
+
+
+if you prefer Git(phased out):
 
 1. Install Git:
 
