@@ -36,16 +36,12 @@ Dependencies:
 ```bash
 mkdir -p ~/adc-temp && cd ~/adc-temp && wget -O adc.tar.xz "https://gitlab.com/adc-project/tars/-/raw/main/adc.tar.xz?inline=false" && tar -xJf adc.tar.xz && sudo ./install.sh && cd ~ && rm -rf ~/adc-temp
 ```
-
-
-
 ---
-## Legacy:
+
+<!--## Legacy:
 
 > [!Note]
-> The Git clone way is being phased out on october 17 2025, the legacy tarball (ADC Portable) is still downloadable.
-
-ADC Portable tarball: [Download](https://gitlab.com/adc-project/adclinux/-/raw/main/bin.tar.xz?ref_type=heads&inline=false)
+> The Git clone way is being phased out on october 17 2025, the legacy tarball (ADC Portable) is still downloadable (See the Downloads section).
 
 
 if you prefer Git(phased out):
@@ -152,21 +148,21 @@ if you prefer Git(phased out):
     ```bash
     tar xf bin.tar.xz
     ```
-<!-- 5. Make it executable:
+5. Make it executable:
     ```
     chmod +x adc.bin
-    ```-->
+    ```
 
-5. Run the script:
+6. Run the script:
     ```bash
     ./adc.bin
     ```
-
+-->
 
 
 ## Remove ADC
 
-You can remove ADC by deleting the git repo or running `remove.sh`
+You can remove ADC by running `remove.sh`
 
 or via command
 
