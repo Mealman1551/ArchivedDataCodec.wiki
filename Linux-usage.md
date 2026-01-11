@@ -11,7 +11,7 @@
 
 1. Donwload the tarball
 
-You can download the tarball here: [Download](https://gitlab.com/adc-project/tars/-/raw/main/adc.tar.xz?inline=false)
+You can download the tarball here: [Download](https://github.com/Mealman1551/ArchivedDataCodec/releases/download/v1.4.4/adc.tar.xz)
 
 2. Unpack the tarball
 
@@ -25,8 +25,6 @@ in the terminal to use ADC
 
 ---
 
-ADC Portable tarball: [Download](https://gitlab.com/adc-project/adclinux/-/raw/main/bin.tar.xz?ref_type=heads&inline=false)
-
 ## Command
 
 Dependencies:
@@ -34,7 +32,7 @@ Dependencies:
 2. xz-utils
 
 ```bash
-mkdir -p ~/adc-temp && cd ~/adc-temp && wget -O adc.tar.xz "https://gitlab.com/adc-project/tars/-/raw/main/adc.tar.xz?inline=false" && tar -xJf adc.tar.xz && sudo ./install.sh && cd ~ && rm -rf ~/adc-temp
+mkdir -p ~/adc-temp && cd ~/adc-temp && wget -O adc.tar.xz "https://github.com/Mealman1551/ArchivedDataCodec/releases/download/v1.4.4/adc.tar.xz" && tar -xJf adc.tar.xz && sudo ./install.sh && cd ~ && rm -rf ~/adc-temp
 ```
 ---
 
