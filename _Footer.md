@@ -1,3 +1,3 @@
 Official ADC Archiver wiki
 
-<img src="https://raw.githubusercontent.com/Mealman1551/ADC/refs/heads/main/img/banner/ADC%20banner.jpg" alt="ADC banner" width="200">
+<img src="https://github.com/The-ADC-Archiver-Project/Assets/blob/main/banner/banner-site.jpg" alt="ADC banner" width="500">
