@@ -27,10 +27,10 @@ ADC Archiver is a archiving tool similar to Rar but open source, using the Zlib 
 # FAQ's
 **_Q:_**_Why another archiving format?_
 
-**_A:_** ADC is build as a simple compressing and archiving tool without all the commercial things around it.
+**_A:_** ADC is build for simple file blocks and headers to be future proof.
 
 
 **_Q:_** _What compression algorithm does ADC use?_
 
-_**A:**_ Zlib aka DEFLATE algorithm.
+_**A:**_ Zlib/DEFLATE algorithm.
 
