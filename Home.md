@@ -29,8 +29,22 @@ ADC Archiver is a archiving tool similar to Rar but open source, using the Zlib 
 
 **_A:_** ADC is build for simple file blocks and headers to be future proof.
 
-
 **_Q:_** _What compression algorithm does ADC use?_
 
 _**A:**_ Zlib/DEFLATE algorithm.
 
+**_Q:_** _How can I add folders in an ADC container?_
+
+_**A:**_ You can create archives with folders within the archiver itself (currently in Aurora/Unstable), ADC can also create tarballs like `file.tar.adc` this is the recommended way.
+
+**_Q:_** _Is ADC available for macOS?_
+
+_**A:**_ No! And i never will support it, macOS has strict developer and signing policies that i will not work with.
+
+**_Q:_** _Is ADC written with AI_
+
+_**A:**_ Partially, the main code is written by me and i use AI to enhance it and clean up bloated code.
+
+**_Q:_** _Is ADC stable?_
+
+_**A:**_ As of the current release, yes, the codebase is stable enough, tho it will be more stable withing upcoming updates, features like crc hashes, caching and more will be planned for future updates.
