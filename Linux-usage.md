@@ -11,7 +11,7 @@
 
 1. Donwload the tarball
 
-You can download the tarball here: [Download](https://github.com/Mealman1551/ArchivedDataCodec/releases/download/v1.4.4/adc.tar.xz)
+You can download the tarball here: [Download](https://github.com/Mealman1551/ArchivedDataCodec/releases/download/v1.4.5/adc.tar.xz)
 
 2. Unpack the tarball
 
@@ -32,7 +32,7 @@ Dependencies:
 2. xz-utils
 
 ```bash
-mkdir -p ~/adc-temp && cd ~/adc-temp && wget -O adc.tar.xz "https://github.com/Mealman1551/ArchivedDataCodec/releases/download/v1.4.4/adc.tar.xz" && tar -xJf adc.tar.xz && sudo ./install.sh && cd ~ && rm -rf ~/adc-temp
+mkdir -p ~/adc-temp && cd ~/adc-temp && wget -O adc.tar.xz "https://github.com/Mealman1551/ArchivedDataCodec/releases/download/v1.4.5/adc.tar.xz" && tar -xJf adc.tar.xz && sudo ./install.sh && cd ~ && rm -rf ~/adc-temp
 ```
 ---
 
@@ -169,4 +169,4 @@ wget -O- "https://gitlab.com/adc-project/bash/-/raw/main/remove.sh" | bash
 ```
 
 
-###### &copy; 2025 Mealman1551
+###### &copy; 2026 Mealman1551
