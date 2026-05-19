@@ -1,5 +1,3 @@
-# ADC Aurora (Unstable/Rolling Release)
-
 ## What is Aurora?
 
 Aurora is a snapshot of the main development flow. Aurora snapshots (tags) are working development snapshots making it possible to test new updates in ADC.
