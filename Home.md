@@ -16,6 +16,8 @@ ADC Archiver is a archiving tool similar to Rar but open source, using the Zlib 
 
 [ADC Aurora (Unstable Rolling Release](https://github.com/Mealman1551/ADC/wiki/ADC-Aurora-(Unstable-Rolling-Release)))
 
+[Building ADC on Windows](https://github.com/Mealman1551/ArchivedDataCodec/wiki/Building-ADC-on-Windows)
+
 [Codenames](https://github.com/Mealman1551/ADC/wiki/Codenames)
 
 [Linux usage](https://github.com/Mealman1551/ADC/wiki/Linux-usage)
