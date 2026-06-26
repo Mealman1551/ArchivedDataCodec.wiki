@@ -29,7 +29,7 @@ choco install make
 
 ##### Downloading and extracting source code
 
-1. Download and extract: [source_code.zip](https://github.com/Mealman1551/ArchivedDataCodec/archive/refs/tags/v1.4.5.zip)
+1. Download and extract: [source_code.zip](https://github.com/Mealman1551/ArchivedDataCodec/archive/refs/heads/stable/1.4.zip)
 
 ##### Installing Python and VS Build Tools
 
