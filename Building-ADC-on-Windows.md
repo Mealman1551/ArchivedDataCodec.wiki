@@ -29,7 +29,7 @@ choco install make
 
 ##### Downloading and extracting source code
 
-1. Download and extract: [source_code.zip](https://github.com/Mealman1551/ArchivedDataCodec/archive/refs/heads/stable/1.4.zip)
+1. Download and extract: [source_code.zip](https://github.com/Mealman1551/ArchivedDataCodec/archive/refs/heads/stable/1.5.zip)
 
 ##### Installing Python and VS Build Tools
 
@@ -55,7 +55,7 @@ Enter-VsDevShell -VsInstallPath "C:\Program Files (x86)\Microsoft Visual Studio\
 Then:
 
 ```powershell
-cd ArchivedDataCodec-1.4.5
+cd ArchivedDataCodec-1.5.0
 ```
 
 Then:
